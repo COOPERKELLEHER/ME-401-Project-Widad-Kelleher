@@ -1,6 +1,6 @@
 # ME-401-Project-Widad-Kelleher
 ME-401-Project-Widad-Kelleher: Super Sonic Aircraft Engine Optimization
-Optimizing a Supersonic Engine During Flight — Ramjet-to-Scramjet Transition Analysis
+Optimizing a Supersonic Engine During Flight | Ramjet to Scramjet Transition Analysis
 
 ME 401: Cooper Kelleher & Mo Widad
 
