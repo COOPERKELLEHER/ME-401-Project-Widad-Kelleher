@@ -1,0 +1,7 @@
+{
+  "category": "",
+  "text": "Close guess, but that's not what it's doing \u2014 worth stopping on this, since format specifiers like %.1f are used constantly for the rest of the script and the \"%\" symbol is misleading you into thinking \"percent.\"\n\n%.1f has nothing to do with percentages or tolerance. Breaking it apart:\n\n% marks \"a value goes here, formatted a certain way\"\nf means \"print this as a floating-point (decimal) number\"\n.1 means \"show exactly 1 digit after the decimal point\"\n\nSo %.1f just controls how many decimal places get displayed \u2014 nothing about accuracy or approximation. Since dT = T_outer - T_inner = 35 - 19 = 16 exactly, that line prints:\n\nDelta T            = 16.0 K\n\nNotice it still shows .0 even though 16 has no fractional part \u2014 the format specifier forces one decimal digit no matter what the actual value is.\n\nQuick check: suppose dT had come out to 16.457 instead of a clean 16 (say from some other calculation). What would fprintf('...%.1f K\\n', dT) print in that case?",
+  "tag": "helpful",
+  "timestamp": "2026-09-04T21:23:40.422248",
+  "session_id": "20260904_211920"
+}

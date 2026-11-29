@@ -1,0 +1,7 @@
+{
+  "category": "",
+  "text": "\\n is the newline character \u2014 inside a string that fprintf reads, it means \"move the cursor to the start of a new line,\" same as hitting Enter. It's not printed as visible text; it's an instruction to the display.\n\nTwo of them back to back, \\n\\n, means \"end this line, then also leave one full blank line\" \u2014 the first \\n finishes the current line, the second one skips an entire empty line before whatever prints next. That's why in the Command Window you saw a gap between \"=== Fixed geometry ===\" block and \"=== Baseline case ===\" block \u2014 that trailing \\n\\n at the end of Section 1's last fprintf is what puts the blank line there. Purely cosmetic \u2014 doesn't touch any of the physics or numbers.\n\nNow, back to the one you skipped \u2014 I want to make sure the %.1f idea actually landed: if dT had come out to 16.457 instead of a clean 16, what would fprintf('...%.1f K\\n', dT) print?",
+  "tag": "helpful",
+  "timestamp": "2026-09-04T21:23:52.211840",
+  "session_id": "20260904_211920"
+}
